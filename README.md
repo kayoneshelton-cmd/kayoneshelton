@@ -38,8 +38,3 @@ Consultas SQL
 Análise de Dados com Python
 Projetos em HTML, CSS e JavaScript
 Automação com Python
-
-📫 Contato
-
-LinkedIn:[](https://www.linkedin.com/in/kayone-shelton-b13a52190/)
-E-mail:[](kayoneshelton@gmail.com)
